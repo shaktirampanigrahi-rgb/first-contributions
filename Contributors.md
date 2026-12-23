@@ -2,6 +2,7 @@ Hello Everyone
 - [Shourya Rode](https://github.com/shouryamrode7-ship-it)
 - [Yash Gupta](https://github.com/AlgoArchitect3005) 
 - [moussa Karembe](https://github.com/mkare078)
+- [shaktiram panigrahi]--first ever contribution !.....https://github.com/shaktirampanigrahi-rgb
 - [Krishna Jha](https://github.com/kosmoscpp) - This is not my first contribution, but if merged will be my first PR merged!
 - [Kamal](https://github.com/kamal-S07) - My first contribution to open source :)
 - [Waseem Ashraf](https://github.com/Waseem989)
